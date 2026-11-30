@@ -1,1 +1,5 @@
 Prva linija teksta u info.txt
+
+
+
+Prva linija u info.txt
